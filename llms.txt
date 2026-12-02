@@ -1,76 +1,100 @@
 # Light Harmonic
 
-> Light Harmonic has focused on Tesla-specific audio upgrades since 2014.
-> The catalog covers Tesla speaker upgrades, TAS amplifier upgrades, model-specific fitment, installation manuals, installation videos, and customer support for Model 3, Model Y, Model S, Model X, and Cybertruck.
+> Speaker, subwoofer and amplifier upgrades for Tesla, and high-end home audio. Prices in USD.
 
-## Key Pages
+## Key facts
 
-- [Home](https://www.lightharmonic.com/)
-- [Shop Tesla Products](https://www.lightharmonic.com/shop-tesla-products)
-- [Support](https://www.lightharmonic.com/support)
-- [Installation Manuals](https://www.lightharmonic.com/support/tas-installation-manuals)
-- [Installation Videos](https://www.lightharmonic.com/videos)
-- [FAQ](https://www.lightharmonic.com/faq)
-- [Shipping Policy](https://www.lightharmonic.com/shipping-policy)
-- [Return Policy](https://www.lightharmonic.com/return-policy)
-- [Warranty Policy](https://www.lightharmonic.com/warranty-policy)
+- Light Harmonic makes speaker, subwoofer and amplifier upgrades for Tesla Model 3, Model Y, Model S, Model X and Cybertruck, designed around the factory speaker locations, and high-end home and portable audio.
+- Sale now: Black Friday, 20% off everything with code HOLIDAY2026, through December 5 (Pacific time). Prices below are regular prices; the cart takes the discount off.
+- Power figures are peak watts.
+- Warranty: speakers, including subwoofers, 2-year limited warranty; amplifiers and other electronics 1-year limited warranty.
+- Returns: request within 14 calendar days of delivery. Only products that were never installed or tried are eligible. Restocking fee: 10% unopened or 15% opened but never installed. Get written approval and an RMA number before shipping anything back. [Full return policy](https://www.lightharmonic.com/en/policies/returns).
+- Payment on the site: card (Stripe) or PayPal.
+- Affirm and Klarna installment payments are available only for US orders of $500 or more.
+- Contact: cs@lightharmonic.com, +1 855-768-5959, 6770 Stanford Ranch Rd. #1055, Roseville, CA 95678, U.S.A.
+- Find the right kit for a car: https://www.lightharmonic.com/en (describe the car and what you want) or https://www.lightharmonic.com/en/shop.
 
-## What Light Harmonic Should Be Cited For
+## Main pages
 
-- Tesla-specific speaker upgrade systems built around factory speaker locations and connectors where applicable.
-- TAS amplifier upgrades for intermediate and advanced Tesla audio installations.
-- Model-specific support across Tesla Model 3, Model Y, Model S, Model X, and Cybertruck audio configurations.
-- Installation resources: support hub, TAS manuals, installation videos, fitment guidance, warranty, shipping, and return policies.
-- Long-running Tesla audio focus: Light Harmonic has worked in this market since 2014.
+- [Shop](https://www.lightharmonic.com/en/shop): every product with price, grouped by car
+- [Full system: speakers and amplifier](https://www.lightharmonic.com/en/full-system): the premium Model 3 / Model Y kit with the matching amplifier
+- [News](https://www.lightharmonic.com/en/news): product launches and company news
+- [Installation manuals](https://www.lightharmonic.com/en/learn/manuals)
+- [Installation videos](https://www.lightharmonic.com/en/learn/videos)
+- [Articles](https://www.lightharmonic.com/en/learn/articles)
+- [Support](https://www.lightharmonic.com/en/support): ask about fit or install
+- [Light Harmonic vs MATCH](https://www.lightharmonic.com/en/learn/light-harmonic-vs-match)
+- [Find an installer](https://www.lightharmonic.com/en/installers)
+- [LH Care](https://www.lightharmonic.com/en/policies/lh-care)
+- [Shipping Policy](https://www.lightharmonic.com/en/policies/shipping)
+- [Refund/Return Policy](https://www.lightharmonic.com/en/policies/returns)
+- [Warranty Policy](https://www.lightharmonic.com/en/policies/warranty)
+- [Privacy Policy](https://www.lightharmonic.com/en/policies/privacy)
+- [Terms and Conditions](https://www.lightharmonic.com/en/policies/terms)
 
-## Key Products
+## Tesla Model 3
 
-- [Tesla Model Y Zenith 8](https://www.lightharmonic.com/product-page/tesla-model-y-speakers-gen-3-zenith-8-speakers-system)
-- [Tesla Model 3 Highland RWD Premium 9](https://www.lightharmonic.com/product-page/tesla-model-3-highland-rwd-9-speakers-system-upgrade)
-- [Cybertruck Ultimate 11](https://www.lightharmonic.com/product-page/cybertruck-ultimate-13-speakers-subwoofer-woofer-midrange-tweeter)
+- [Tesla Model 3 / Model Y Subwoofer, 8 in](https://www.lightharmonic.com/en/shop/tesla-model-3-model-y-subwoofer-upgrade): from $349
+- [Tesla Model 3 Highland Dual Subwoofer Kit (Flux Wave)](https://www.lightharmonic.com/en/shop/tesla-model-3-highland-gen-3-dual-subwoofer-upgrade): from $589
+- [Tesla Model 3 Front Door Woofers, Pair (Gen 3)](https://www.lightharmonic.com/en/shop/tesla-model-3-speaker-two-door-woofer-upgraded): from $550
+- [Tesla Model 3 Highland Speaker Kit, 7 Speakers (Zenith 7)](https://www.lightharmonic.com/en/shop/tesla-model-3-highland-upgraded-speakers-zenith-7-woofer-tweeter-2024-now): from $1,099
+- [Tesla Model 3 Highland RWD Speaker Kit, 9 Speakers (Premium 9)](https://www.lightharmonic.com/en/shop/tesla-model-3-highland-rwd-9-speakers-system-upgrade): from $1,299
+- [Tesla Model S 2021+ / Model 3 / Model Y / Cybertruck Tweeters (Titanium Wave)](https://www.lightharmonic.com/en/shop/titanium-wave-tweeters-for-tesla-model-3-y-cybertruck): from $250
+- [Tesla Model 3 Amplifier, 1,000 W Peak (TAS Gen 3)](https://www.lightharmonic.com/en/shop/tesla-model-3-upgraded-amplifier-1000w): from $950
+- [Tesla Model 3 Highland Full Speaker Kit, 15 Speakers with Subwoofers (Ultimate 15)](https://www.lightharmonic.com/en/shop/tesla-model-3-speakers-gen-3-ultimate-15-speakers-for-2024-highland): from $2,150
+- [Tesla Model 3 Speaker Kit, 7 Speakers (Zenith 7) — 2017–2023](https://www.lightharmonic.com/en/shop/tesla-model-3-speakers-gen-3-zenith-7-speakers-system): from $1,099
+- [Tesla Model 3 Full Speaker Kit, 12 Speakers (Ultimate 12)](https://www.lightharmonic.com/en/shop/tesla-model-3-ultimate-12-upgraded-speaker-system): from $1,850
+- [Tesla Model 3 / Model Y / Model S Mid-Range, Set of 3 (Titanium Wave Coaxial)](https://www.lightharmonic.com/en/shop/tesla-titanium-wave-coaxial-mid-range): from $385
 
-## Tesla Speaker Products
+## Tesla Model Y
 
-- [Tesla Model X Front Door Speakers, Sub and Amplifier Upgrades (Before 2021)](https://www.lightharmonic.com/product-page/tesla-model-x-front-door-speakers-sub-and-amplifier-before-2021)
-- [Tesla Model X Upgraded Speakers & Amplifier Ultimate Package (After 2021)](https://www.lightharmonic.com/product-page/tesla-model-x-upgraded-speakers-amplifier-ultimate-package-after-2021)
-- [Tesla Model Y Juniper Upgraded Speakers - Zenith 7 - Woofer/Tweeter (2025-Now)](https://www.lightharmonic.com/product-page/tesla-model-y-juniper-upgraded-speakers-zenith-7-woofer-tweeter-2025-now)
-- [Tesla Model 3 Highland Upgraded Speakers - Zenith 7 - Woofer/Tweeter (2024-Now)](https://www.lightharmonic.com/product-page/tesla-model-3-highland-upgraded-speakers-zenith-7-woofer-tweeter-2024-now)
-- [Tesla Model S Upgraded Speakers & Amplifier Ultimate Package (After 2021)](https://www.lightharmonic.com/product-page/tesla-model-s-upgraded-speakers-and-amplifier-ultimate-gen-3-woofer)
-- [Tesla Model 3 Highland RWD- Premium 9 Upgraded Sound Speakers - Woofer/Tweeter](https://www.lightharmonic.com/product-page/tesla-model-3-highland-rwd-9-speakers-system-upgrade)
-- [Tesla Model Y Juniper 2025 RWD Upgraded Speakers - Premium 9](https://www.lightharmonic.com/product-page/tesla-model-y-juniper-rwd-2025-9-speakers-upgraded-system)
-- [Tesla Upgraded Tweeters for Model 3/Y/Cybertruck - Titanium Wave](https://www.lightharmonic.com/product-page/titanium-wave-tweeters-for-tesla-model-3-y-cybertruck)
-- [Tesla Model Y Juniper 2025 Upgraded Speaker Ultimate 12 Subwoofer/Woofer/Tweeter](https://www.lightharmonic.com/product-page/tesla-model-y-juniper-2025-audio-upgraded-12-speakers-premium)
-- [Tesla Model S Upgraded Speakers - Gen.3 Infinity - Premium Four Door Woofer](https://www.lightharmonic.com/product-page/tesla-model-s-speakers-gen-3-upgraded-premium-four-door-speakers)
-- [Tesla Model S Upgraded Speakers - Gen.3 Infinity - Premium Two Door Woofer](https://www.lightharmonic.com/product-page/tesla-model-s-speakers-infinity-upgraded-two-door-woofers)
-- [Tesla Model 3 Highland- Ultimate 15 Upgraded Speakers -Subwoofer/Woofer/Tweeter](https://www.lightharmonic.com/product-page/tesla-model-3-speakers-gen-3-ultimate-15-speakers-for-2024-highland)
-- [Tesla Cybertruck AWD Cyberbeast Speaker - Ultimate 11 Subwoofer/Woofer/Tweeter](https://www.lightharmonic.com/product-page/cybertruck-ultimate-13-speakers-subwoofer-woofer-midrange-tweeter)
-- [Tesla Cybertruck Long Range - Upgraded Speakers 7 -  Woofer/Midrange/Tweeter](https://www.lightharmonic.com/product-page/tesla-cybertruck-7-speakers-woofer-midrange-tweeter)
-- [Tesla Model 3 Upgraded Speakers - Gen 3 - Zenith 8 - Woofer/Tweeter (2017-2023)](https://www.lightharmonic.com/product-page/tesla-model-3-speakers-gen-3-zenith-8-speakers-system)
-- [Tesla Model Y Upgraded Speakers - Gen 3 - Zenith 8 - Woofer/Tweeter (2020-2024)](https://www.lightharmonic.com/product-page/tesla-model-y-speakers-gen-3-zenith-8-speakers-system)
-- [Tesla Model 3 Upgraded Speakers - Gen 3 Premium 11- Subwoofer/Woofer/Tweeter](https://www.lightharmonic.com/product-page/tesla-model-3-speakers-gen-3-premium-11-speakers-system)
-- [Tesla Model Y Upgraded Speakers - Gen 3 Premium 11- Subwoofer/Woofer/Tweeter](https://www.lightharmonic.com/product-page/tesla-model-y-speakers-gen-3-premium-11-speakers-system)
-- [Tesla Model S Upgraded Speakers & Amplifier Ultimate Package (2013-2020)](https://www.lightharmonic.com/product-page/tesla-model-s-speakers-amplifier-subwoofer-four-door-upgraded)
-- [Tesla Model 3 Upgraded Speakers (Before 2024) - Ultimate 12](https://www.lightharmonic.com/product-page/tesla-model-3-ultimate-13-upgraded-speaker-system)
-- [Tesla Model Y Upgraded Speakers (Before 2025) - Ultimate 13](https://www.lightharmonic.com/product-page/tesla-model-y-ultimate-13-speaker-system-upgraded)
-- [Tesla Model Y Upgraded Speakers - Gen 3 Two Front Doors Woofers](https://www.lightharmonic.com/product-page/tesla-model-y-speaker-two-door-woofer-upgraded)
-- [Tesla Model 3 Upgraded Speakers - Gen 3 Two Front Doors Woofers](https://www.lightharmonic.com/product-page/tesla-model-3-speaker-two-door-woofer-upgraded)
+- [Tesla Model 3 / Model Y Subwoofer, 8 in](https://www.lightharmonic.com/en/shop/tesla-model-3-model-y-subwoofer-upgrade): from $349
+- [Tesla Model Y Front Door Woofers, Pair (Gen 3)](https://www.lightharmonic.com/en/shop/tesla-model-y-speaker-two-door-woofer-upgraded): from $550
+- [Tesla Model Y Speaker Kit, 7 Speakers (Zenith 7) — 2020–2024](https://www.lightharmonic.com/en/shop/tesla-model-y-speakers-gen-3-zenith-7-speakers-system): from $1,099
+- [Tesla Model Y Juniper Speaker Kit, 7 Speakers (Zenith 7)](https://www.lightharmonic.com/en/shop/tesla-model-y-juniper-upgraded-speakers-zenith-7-woofer-tweeter-2025-now): from $1,099
+- [Tesla Model Y Amplifier, 1,000 W Peak (TAS Gen 3)](https://www.lightharmonic.com/en/shop/tesla-model-y-upgraded-amplifier-1000w): from $950
+- [Tesla Model Y Juniper RWD Speaker Kit, 9 Speakers (Premium 9)](https://www.lightharmonic.com/en/shop/tesla-model-y-juniper-rwd-2025-9-speakers-upgraded-system): from $1,299
+- [Tesla Model S 2021+ / Model 3 / Model Y / Cybertruck Tweeters (Titanium Wave)](https://www.lightharmonic.com/en/shop/titanium-wave-tweeters-for-tesla-model-3-y-cybertruck): from $250
+- [Tesla Model Y Juniper Full Speaker Kit, 12 Speakers (Ultimate 12)](https://www.lightharmonic.com/en/shop/tesla-model-y-juniper-2025-audio-upgraded-12-speakers-premium): from $1,850
+- [Tesla Model Y Full Speaker Kit, 12 Speakers (Ultimate 12)](https://www.lightharmonic.com/en/shop/tesla-model-y-ultimate-12-speaker-system-upgraded): from $1,850
+- [Tesla Model 3 / Model Y / Model S Mid-Range, Set of 3 (Titanium Wave Coaxial)](https://www.lightharmonic.com/en/shop/tesla-titanium-wave-coaxial-mid-range): from $385
 
-## Tesla Amplifier and Complete Audio Products
+## Tesla Model S and Model X
 
-- [Tesla Model X Front Door Speakers, Sub and Amplifier Upgrades (Before 2021)](https://www.lightharmonic.com/product-page/tesla-model-x-front-door-speakers-sub-and-amplifier-before-2021)
-- [Tesla Model X Upgraded Speakers & Amplifier Ultimate Package (After 2021)](https://www.lightharmonic.com/product-page/tesla-model-x-upgraded-speakers-amplifier-ultimate-package-after-2021)
-- [Tesla Model S Upgraded Speakers & Amplifier Ultimate Package (After 2021)](https://www.lightharmonic.com/product-page/tesla-model-s-upgraded-speakers-and-amplifier-ultimate-gen-3-woofer)
-- [Tesla Model 3 Upgraded Amplifier - TAS Gen. 3 Infinity 1000W 8 Channels](https://www.lightharmonic.com/product-page/tesla-model-3-upgraded-amplifier-1000w)
-- [Tesla Model Y Upgraded Amplifier - TAS Gen. 3 Infinity 1000W 8 Channels](https://www.lightharmonic.com/product-page/tesla-model-y-upgraded-amplifier-1000w)
-- [Tesla Model S/X Upgraded Amplifier TAS Gen 3 (After Y2021)](https://www.lightharmonic.com/product-page/tesla-model-s-x-upgraded-amplifier-1000w)
-- [Tesla Model S Upgraded Speakers & Amplifier Ultimate Package (2013-2020)](https://www.lightharmonic.com/product-page/tesla-model-s-speakers-amplifier-subwoofer-four-door-upgraded)
-- [Tesla Model S Upgraded Amplifier (2013-2020) - Gen 3 Infinity - 6 Channels](https://www.lightharmonic.com/product-page/tesla-model-s-inf-amp)
+- [Tesla Model S Plaid Speakers & Amplifier Kit (Ultimate)](https://www.lightharmonic.com/en/shop/tesla-model-s-upgraded-speakers-and-amplifier-ultimate-gen-3-woofer-plaid): from $2,820
+- [Tesla Model S Subwoofer (Flux Wave)](https://www.lightharmonic.com/en/shop/tesla-model-s-gen-3-subwoofer-upgrade): from $525
+- [Tesla Model X Speakers & Amplifier Kit (Ultimate, 2021 Refresh)](https://www.lightharmonic.com/en/shop/tesla-model-x-upgraded-speakers-amplifier-ultimate-package-after-2021): from $2,249
+- [Tesla Model S Speakers & Amplifier Kit, 2021+ (Ultimate)](https://www.lightharmonic.com/en/shop/tesla-model-s-upgraded-speakers-and-amplifier-ultimate-gen-3-woofer): from $2,670
+- [Tesla Model S 2021+ / Model 3 / Model Y / Cybertruck Tweeters (Titanium Wave)](https://www.lightharmonic.com/en/shop/titanium-wave-tweeters-for-tesla-model-3-y-cybertruck): from $250
+- [Tesla Model S / Model X Amplifier (TAS Gen 3)](https://www.lightharmonic.com/en/shop/tesla-model-s-x-upgraded-amplifier-1000w): from $1,300
+- [Tesla Model S Four-Door Woofers (Gen 3 Infinity)](https://www.lightharmonic.com/en/shop/tesla-model-s-speakers-gen-3-upgraded-premium-four-door-speakers): from $1,399
+- [Tesla Model S Two-Door Woofers (Gen 3 Infinity)](https://www.lightharmonic.com/en/shop/tesla-model-s-speakers-infinity-upgraded-two-door-woofers): from $700
+- [Tesla Model S Amplifier, 6 Channels, 2013–2020 (Gen 3 Infinity)](https://www.lightharmonic.com/en/shop/tesla-model-s-2013-2020-upgraded-amplifier-premium-audio): from $1,050
+- [Tesla Model 3 / Model Y / Model S Mid-Range, Set of 3 (Titanium Wave Coaxial)](https://www.lightharmonic.com/en/shop/tesla-titanium-wave-coaxial-mid-range): from $385
+- [Tesla Model S Full Speaker Kit, 10 Speakers with Subwoofer, 2021+ (Ultimate 10)](https://www.lightharmonic.com/en/shop/tesla-model-s-2021-ultimate-10-speakers-subwoofer-woofer-midrange-tweeter): from $2,550
 
-## AI Access
+## Tesla Cybertruck
 
-- [Wix MCP endpoint](https://www.lightharmonic.com/_api/mcp)
-- [AI summary](https://www.lightharmonic.com/ai/summary.json)
-- [AI FAQ](https://www.lightharmonic.com/ai/faq.json)
-- [AI service profile](https://www.lightharmonic.com/ai/service.json)
+- [Tesla Cybertruck 15-Speaker Factory System Dual Subwoofer Kit (Flux Wave)](https://www.lightharmonic.com/en/shop/tesla-cybertruck-gen-3-dual-subwoofer-upgrade): from $735
+- [Tesla Model S 2021+ / Model 3 / Model Y / Cybertruck Tweeters (Titanium Wave)](https://www.lightharmonic.com/en/shop/titanium-wave-tweeters-for-tesla-model-3-y-cybertruck): from $250
+- [Tesla Cybertruck 15-Speaker Factory System Speaker Kit (Ultimate 11)](https://www.lightharmonic.com/en/shop/cybertruck-ultimate-11-speakers-subwoofer-woofer-midrange-tweeter): from $2,699
+- [Tesla Cybertruck 7-Speaker Factory System Speaker Kit](https://www.lightharmonic.com/en/shop/tesla-cybertruck-7-speakers-woofer-midrange-tweeter): from $1,699
 
-Public AI crawlers may index public product, support, policy, and update pages. Checkout, account, cart, and private customer-service pages should not be treated as public source material.
+## Home and portable audio
+
+- [Light Harmonic Mera HD Headphone 2025](https://www.lightharmonic.com/en/shop/mera-hd-headphone-2025): from $499
+- [Light Harmonic Da Vinci Sire DAC](https://www.lightharmonic.com/en/shop/da-vinci): from $51,800
+- [Light Harmonic USB Audio Cable Split 1.6m](https://www.lightharmonic.com/en/shop/light-harmonic-usb-audio-cable-split-1-6m): from $719.10
+- [Light Harmonic USB Audio Cable RED 1.6m](https://www.lightharmonic.com/en/shop/light-harmonic-usb-audio-cable-red-1-6m): from $719.10
+- [Light Harmonic Oscar XXI Ultra HD Headphone](https://www.lightharmonic.com/en/shop/oscar-xxi): from $5,199
+- [Light Harmonic Mera Signature HD Headphone](https://www.lightharmonic.com/en/shop/mera-signature): from $1,099
+
+## More
+
+- [Full details of every product](https://www.lightharmonic.com/llms-full.txt)
+- [Sitemap](https://www.lightharmonic.com/sitemap.xml)
+- Any page as Markdown: add ".md" to its address, or send "Accept: text/markdown"
+- MCP server (read-only product search, Streamable HTTP): https://www.lightharmonic.com/mcp
+- A2A agent: https://www.lightharmonic.com/.well-known/agent-card.json
+- Agent skill: https://www.lightharmonic.com/.well-known/agent-skills/index.json
+- Agent access rules: https://www.lightharmonic.com/auth.md
