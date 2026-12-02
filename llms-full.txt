@@ -87,7 +87,7 @@ Page: https://www.lightharmonic.com/en/full-system
 - Fits: Tesla Model 3 SR/MR RWD, LR RWD
 - A two-speaker set for the front doors.
 
-### Tesla Model Y Amplifier, 1,000 W Peak (TAS Gen 3)
+### Tesla Model Y Amplifier, 1,650 W Peak (TAS Gen 3)
 
 - Page: https://www.lightharmonic.com/en/shop/tesla-model-y-upgraded-amplifier-1000w
 - Price: from $950
@@ -154,7 +154,7 @@ Page: https://www.lightharmonic.com/en/full-system
 - Fits: Tesla Model Y Juniper · LR AWD, Performance
 - A twelve-speaker package with door, dashboard and rear-hatch speakers, tweeters and a subwoofer.
 
-### Tesla Model 3 Amplifier, 1,000 W Peak (TAS Gen 3)
+### Tesla Model 3 Amplifier, 1,650 W Peak (TAS Gen 3)
 
 - Page: https://www.lightharmonic.com/en/shop/tesla-model-3-upgraded-amplifier-1000w
 - Price: from $950
@@ -166,7 +166,6 @@ Page: https://www.lightharmonic.com/en/full-system
 - Page: https://www.lightharmonic.com/en/shop/tesla-model-s-x-upgraded-amplifier-1000w
 - Price: from $1,300
 - Fits: Tesla Model S Standard Range, Long Range, Plaid; Tesla Model X AWD, Plaid
-- An eight-channel Class-D amplifier.
 
 ### Tesla Model S Four-Door Woofers (Gen 3 Infinity)
 
